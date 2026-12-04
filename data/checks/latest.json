@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:13:17Z",
+ "generated": "2026-12-04T06:13:38Z",
  "latest": {
   "pravo-chukotka|russia/chukotka/acts": {
    "attempt": 1,
@@ -13,37 +13,25 @@
    },
    "census": {
     "checked": 1093,
-    "current": 1086,
+    "current": 1093,
     "gone": 0,
-    "held": 1086,
-    "newest_in_repo": "2026-11-25",
-    "pending": 7,
-    "repo": 1086,
+    "held": 1093,
+    "newest_in_repo": "2026-12-02",
+    "pending": 0,
+    "repo": 1093,
     "source_in_scope": 1093
    },
-   "check_id": "ru-pravo-chukotka-20261203T052119Z",
-   "commits": {
-    "count": 2,
-    "from": "ba96635daefb6250cd7d1d92f7d14176fcd49ae2",
-    "to": "58ff79af1302886f68291b295be3f3043f26ad0b"
-   },
+   "check_id": "ru-pravo-chukotka-20261204T052023Z",
+   "commits": null,
    "corpus": "russia/chukotka/acts",
    "error": null,
-   "finished": "2026-12-03T05:22:02Z",
+   "finished": "2026-12-04T05:20:53Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region87: 1093 law-type documents listed (every page read); 1086 held here; 7 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region87: 1093 law-type documents listed (every page read); 1093 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "8700202612020001",
-     "8700202612020002",
-     "8700202612020003",
-     "8700202612020004",
-     "8700202612020005",
-     "8700202612020006",
-     "8700202612020007"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -51,34 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "8700202612020001",
-     "8700202612020002",
-     "8700202612020003",
-     "8700202612020004",
-     "8700202612020005",
-     "8700202612020006",
-     "8700202612020007"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1093 law-type documents in block region87; newest published 2026-12-02",
    "source": "pravo-chukotka",
-   "started": "2026-12-03T05:21:19Z",
+   "started": "2026-12-04T05:20:23Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261203-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
