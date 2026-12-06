@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:31:59Z",
+ "generated": "2026-12-06T06:19:54Z",
  "latest": {
   "pravo-chukotka|russia/chukotka/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1093,
     "source_in_scope": 1093
    },
-   "check_id": "ru-pravo-chukotka-20261205T053132Z",
+   "check_id": "ru-pravo-chukotka-20261206T053002Z",
    "commits": null,
    "corpus": "russia/chukotka/acts",
    "error": null,
-   "finished": "2026-12-05T05:32:07Z",
+   "finished": "2026-12-06T05:30:39Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region87: 1093 law-type documents listed (every page read); 1093 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1093 law-type documents in block region87; newest published 2026-12-02",
    "source": "pravo-chukotka",
-   "started": "2026-12-05T05:31:32Z",
+   "started": "2026-12-06T05:30:02Z",
    "unexplained": 0,
    "update": {
     "parts": []
