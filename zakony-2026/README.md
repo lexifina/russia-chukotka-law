@@ -1,11 +1,15 @@
 # Chukotka Autonomous Okrug: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 20 versions, from 2026-03-02 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region87>
+Законы 2026 · 21 versions, from 2026-03-02 (latest in force: 2026-12-07) · <http://publication.pravo.gov.ru/documents/block/region87>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Закон № 1-ОЗ | [1-oz.md](1-oz.md) | 0 |  |
 | Закон № 10-ОЗ | [10-oz.md](10-oz.md) | 1 | 2026-03-30 |
+| Закон № 100-ОЗ | [100-oz.md](100-oz.md) | 1 | 2026-12-07 |
+| Закон № 101-ОЗ | [101-oz.md](101-oz.md) | 1 | 2026-12-07 |
+| Закон № 102-ОЗ | [102-oz.md](102-oz.md) | 1 | 2026-12-07 |
+| Закон № 103-ОЗ | [103-oz.md](103-oz.md) | 1 | 2026-12-07 |
 | Закон № 11-ОЗ | [11-oz.md](11-oz.md) | 1 | 2026-04-13 |
 | Закон № 12-ОЗ | [12-oz.md](12-oz.md) | 1 | 2026-04-13 |
 | Закон № 13-ОЗ | [13-oz.md](13-oz.md) | 1 | 2026-04-13 |
@@ -102,3 +106,4 @@
 | Закон № 96-ОЗ | [96-oz.md](96-oz.md) | 1 | 2026-12-02 |
 | Закон № 97-ОЗ | [97-oz.md](97-oz.md) | 1 | 2026-12-02 |
 | Закон № 98-ОЗ | [98-oz.md](98-oz.md) | 1 | 2026-12-02 |
+| Закон № 99-ОЗ | [99-oz.md](99-oz.md) | 1 | 2026-12-07 |
