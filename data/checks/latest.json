@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-15T15:07:25Z",
+ "generated": "2026-12-16T15:07:16Z",
  "latest": {
   "pravo-chukotka|russia/chukotka/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-chukotka-20261215T150424Z",
+   "check_id": "ru-pravo-chukotka-20261216T150424Z",
    "commits": null,
    "corpus": "russia/chukotka/acts",
    "error": "RuntimeError: russia-chukotka-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-15T15:04:25Z",
+   "finished": "2026-12-16T15:04:25Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-chukotka",
-   "started": "2026-12-15T15:04:24Z",
+   "started": "2026-12-16T15:04:24Z",
    "unexplained": 0,
    "verify": null
   }
